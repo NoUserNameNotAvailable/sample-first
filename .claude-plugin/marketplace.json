@@ -1,0 +1,14 @@
+{
+  "name": "sample-first",
+  "description": "样片先行 skill",
+  "owner": {
+    "name": "NoUserNameNotAvailable"
+  },
+  "plugins": [
+    {
+      "name": "sample-first",
+      "source": "./",
+      "description": "样片先行：把一句话的模糊想法，通过讨论和粗糙样片一步步落成明确的方案，确认可以开工后再正式制作。"
+    }
+  ]
+}
