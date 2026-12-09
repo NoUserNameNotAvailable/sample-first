@@ -1,0 +1,13 @@
+{
+  "name": "sample-first",
+  "displayName": "样片先行",
+  "description": "把一句话的模糊想法，通过讨论和粗糙样片穿插推进，一步步落成明确的方案，用户确认可以开工后再正式制作。",
+  "author": {
+    "name": "NoUserNameNotAvailable",
+    "url": "https://github.com/NoUserNameNotAvailable"
+  },
+  "homepage": "https://github.com/NoUserNameNotAvailable/sample-first",
+  "repository": "https://github.com/NoUserNameNotAvailable/sample-first",
+  "license": "MIT",
+  "keywords": ["样片", "原型", "需求澄清", "决策记录", "prototype", "requirements"]
+}
